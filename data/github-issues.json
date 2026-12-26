@@ -1,0 +1,132 @@
+{
+ "v": 1,
+ "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
+ "read_at": "2026-12-26T15:20Z",
+ "issues": [
+  {
+   "number": 1,
+   "title": "Send a mail from the draft itself, filled in, with one press by a person",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "area:mail",
+    "kind:product",
+    "maturity:villager",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-26T15:20:11Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/1"
+  },
+  {
+   "number": 2,
+   "title": "The link to Sovereign Mail opens a page that does not exist",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "area:mail",
+    "kind:product",
+    "maturity:villager",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-26T15:20:11Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/2"
+  },
+  {
+   "number": 3,
+   "title": "A sent mail starts the days until the follow-up",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "area:mail",
+    "area:today",
+    "kind:product",
+    "maturity:villager",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-26T15:20:12Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/3"
+  },
+  {
+   "number": 4,
+   "title": "Show who waits for our answer, the longest wait first",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "area:today",
+    "kind:product",
+    "maturity:villager",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-26T15:20:13Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/4"
+  },
+  {
+   "number": 5,
+   "title": "Attachments go with the draft, from the CRM into the mail tool",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "area:mail",
+    "kind:product",
+    "maturity:villager",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-26T15:20:14Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/5"
+  },
+  {
+   "number": 6,
+   "title": "Add a login or a file to a draft, encrypted by Send",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "area:mail",
+    "kind:product",
+    "maturity:explorer",
+    "plan-first",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-26T15:20:15Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/6"
+  },
+  {
+   "number": 7,
+   "title": "Remove a person: everywhere, and with a list of what is left",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "area:people",
+    "area:vault",
+    "kind:product",
+    "maturity:explorer",
+    "plan-first",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-26T15:20:15Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/7"
+  },
+  {
+   "number": 8,
+   "title": "Questions do not show in a vault that an agent made for somebody",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "area:design",
+    "area:vault",
+    "kind:product",
+    "maturity:villager",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-26T15:20:16Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/8"
+  }
+ ]
+}

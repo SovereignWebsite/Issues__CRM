@@ -1,0 +1,19 @@
+{
+ "v": 1,
+ "level": "issue",
+ "issue": "crm-7",
+ "extends": "../../ontology",
+ "place": {
+  "kind": "product",
+  "area": [
+   "people",
+   "vault"
+  ],
+  "platform": [
+   "any"
+  ],
+  "maturity": "explorer",
+  "start": "plan-first"
+ },
+ "links": []
+}
