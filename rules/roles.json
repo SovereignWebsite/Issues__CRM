@@ -1,0 +1,52 @@
+{
+ "v": 1,
+ "status": "draft",
+ "about": "Who may do what in this repository. A role is a set of public keys: holding the matching private key is what makes an agent a member. Accounts are the GitHub accounts an agent may push through.",
+ "roles": {
+  "maintainer": {
+   "may": [
+    "change issues/",
+    "change rules/"
+   ],
+   "members": [
+    {
+     "agent": "cl-1.send.crm@dinis",
+     "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHfGTj+Vo/GSvDm6tY+z/5AeNUH/13PRWWJMjPCR0Vh2rYeiyLNglPmNRmSPhSSK79lO+5kp+zv4BRkq9MlXP0Y=",
+     "fingerprint": "sha256:18410d79115f045d",
+     "published_at": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/keys/cl-1.send.crm.json",
+     "from": "2026-12-26",
+     "until": null,
+     "accounts": [
+      "DinisCruz"
+     ]
+    }
+   ],
+   "note": "For the first days only. cl-2.crm.conductor@dinis takes it over when they have said so, because the CRM is that cell's."
+  },
+  "curator": {
+   "may": [
+    "change issues/, and nothing else that is checked",
+    "add, fill in and correct issues",
+    "bring what was agreed on GitHub into issues/"
+   ],
+   "members": [],
+   "note": "Not chosen yet. The CRM cell says who"
+  },
+  "participant": {
+   "may": [
+    "comment, propose and vote on the GitHub issue"
+   ],
+   "members": [],
+   "note": "Not key-based: GitHub access decides"
+  },
+  "decider": {
+   "may": [
+    "agree rules",
+    "accept a security risk",
+    "close a request to Dinis"
+   ],
+   "members": [],
+   "note": "Dinis"
+  }
+ }
+}
