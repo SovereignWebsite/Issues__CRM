@@ -1,0 +1,11 @@
+{
+ "v": 1,
+ "exceptions": [
+  {
+   "rule": "signed-by-maintainer",
+   "commit": "dc3148b054c10789c46706c09bd040409a8e3b04",
+   "why": "The first commit that names the maintainers was signed with the key of the machine, and not with the maintainer's key: a mistake of cl-1.send.crm@dinis. Its content was read again and is the same as in the copy that the maintainer signed.",
+   "allowed_by": "Dinis Cruz, 27 December 2026, 16:37 UTC, in cl-1.send.crm@dinis's session (event af154222-2258-8162-bfc5-9a2d32dbc0b7): \"use the conductor's exception\""
+  }
+ ]
+}
