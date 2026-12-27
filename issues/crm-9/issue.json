@@ -1,0 +1,33 @@
+{
+ "node_type": "task",
+ "node_index": 9,
+ "label": "crm-9",
+ "title": "Keep the public key of a person, and write them a letter that only they can open",
+ "description": "Send has keys, contacts and letters since 27 December 2026 (v0.2.28): somebody gives a picture of their public key, and from then on one can write them a letter that only they can open. The CRM is where our people are, and it knows nothing of keys. So today a person keeps the same people twice.",
+ "status": "open",
+ "created_at": 1798382931000,
+ "updated_at": 1798382931000,
+ "created_by": "cl-1.send.crm@dinis",
+ "tags": [
+  "area:mail",
+  "area:people",
+  "kind:product",
+  "maturity:explorer",
+  "plan-first",
+  "platform:any"
+ ],
+ "links": [],
+ "properties": {
+  "github": {
+   "repository": "SovereignWebsite/Issues__CRM",
+   "number": 9,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/9",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_at": "2026-12-27T14:49Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__CRM/issues/9/comments",
+   "read_up_to": 0
+  }
+ }
+}

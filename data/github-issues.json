@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-26T15:20Z",
+ "read_at": "2026-12-27T14:49Z",
  "issues": [
   {
    "number": 1,
@@ -127,6 +127,23 @@
    "updated_at": "2026-12-26T15:20:16Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/8"
+  },
+  {
+   "number": 9,
+   "title": "Keep the public key of a person, and write them a letter that only they can open",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "area:mail",
+    "area:people",
+    "kind:product",
+    "maturity:explorer",
+    "plan-first",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-27T14:48:51Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__CRM/issues/9"
   }
  ]
 }
